@@ -1,0 +1,59 @@
+# Environment
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+output/
+logs/
+*.log
+*.zip
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sensitive data
+credentials.json
+secrets.json
+tokens.txt
+
+# OS
+Thumbs.db
+.DS_Store
+output/
